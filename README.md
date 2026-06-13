@@ -1,4 +1,4 @@
-# hugo-llms-mcp
+# Hugo MCP server
 
 A generic **MCP (Model Context Protocol) server** for any Hugo blog, deployed on Cloudflare Workers.
 
