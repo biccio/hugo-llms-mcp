@@ -1,0 +1,18 @@
+# hugo-llms-mcp — Cloudflare Worker configuration
+# Replace the placeholder values below, then run: wrangler deploy
+
+name = "hugo-llms-mcp"          # Worker name — will become part of the *.workers.dev URL
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Required: canonical URL of your Hugo site (no trailing slash)
+SITE_URL = "https://your-hugo-blog.com"
+
+# Required: human-readable name shown in MCP tool descriptions
+SITE_NAME = "My Hugo Blog"
+
+# Optional: content cache TTL in seconds (default: 3600 = 1 hour)
+# Set to 0 to always fetch fresh content on every request
+CACHE_TTL_SEC = "3600"
